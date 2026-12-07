@@ -12,6 +12,7 @@ export function AnchorLink({ sectionId, onClick, children, ...props }: AnchorLin
     event.preventDefault()
     scrollToSection(sectionId)
   }
+  
 
   return (
     <a href={`#${sectionId}`} onClick={handleClick} {...props}>
