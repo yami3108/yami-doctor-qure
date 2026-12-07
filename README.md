@@ -1,6 +1,8 @@
+
 # Doctor Qure landing page
 
 React 19, TypeScript, Vite, Tailwind CSS v4, shadcn/ui (Base UI), TanStack Router, TanStack Query, Axios, Lucide.
+
 Visual identity is taken from the Doctor Qure Figma file (read-only reference).
 
 ## Run
@@ -19,13 +21,19 @@ Copy `.env.example` to `.env` to change settings.
 
 There is no production API yet, so Axios uses a mock adapter (`src/features/landing/services/mockAdapter.ts`)
 backed by clearly labelled fixtures in `src/features/landing/data/mock/`. Mock content shows a "Sample data" badge.
-To switch to a real API set `VITE_USE_MOCK_API=false` and `VITE_API_BASE_URL`. The expected endpoints are
-`GET /specialties`, `GET /doctors?q=&specialty=`, `GET /doctors/:id/slots?date=YYYY-MM-DD`,
-`GET /testimonials`, `GET /faqs` and `POST /appointments`.
+
+To switch to a real API set `VITE_USE_MOCK_API=false` and `VITE_API_BASE_URL`. The expected endpoints are:
+
+- `GET /specialties`
+- `GET /doctors?q=&specialty=`
+- `GET /doctors/:id/slots?date=YYYY-MM-DD`
+- `GET /testimonials`
+- `GET /faqs`
+- `POST /appointments`
 
 ## Structure
 
-```
+```text
 src/
   assets/illustrations/        hero illustration
   components/                  shared pieces (Logo, DoctorAvatar, states, AnchorLink)
